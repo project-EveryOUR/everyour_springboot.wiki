@@ -17,7 +17,7 @@
 
 프론트 엔드 - Visual Studio Code, mdx, TailwindCSS, React18, NextJS<br><br>
 백 엔드 - Intellij, Mysql, Spring boot, Prisma, Sendgrid, Nodejs<br><br>
-협업 툴 -Git, Github, Jira, Discord
+협업 툴 - Git, Github, Jira, Discord
 
 ## 시스템 구성도
 
